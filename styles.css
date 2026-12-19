@@ -141,6 +141,12 @@ h1 em { color: var(--red); font-style: normal; }
 .featured .plan-icon { border: 2px solid #d2a64f; }
 .service-card > a { position: absolute; bottom: 18px; left: 34px; min-height: 44px; display: flex; align-items: center; gap: 12px; padding: 0 14px; border: 1px solid #d7d3ca; background: #fff; font-size: 13px; font-weight: 800; }
 .featured > a { border-color: #d2a64f; background: #fff; color: var(--black); }
+.service-card:hover > a,
+.service-card:focus-within > a {
+  border-color: rgba(255,255,255,.55);
+  background: transparent;
+  color: var(--white);
+}
 .service-card > a span { color: var(--red); }
 .recommended-badge {
   position: absolute;
