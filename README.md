@@ -17,9 +17,9 @@ Abre `index.html` en el navegador.
 
 La dirección no se incluye hasta que esté disponible.
 
-## Publicación en Netlify
+## Publicación en GitHub Pages
 
-1. Crea una cuenta en Netlify.
-2. Selecciona **Add new project** y luego **Deploy manually**.
-3. Arrastra esta carpeta completa a Netlify.
-4. Mantén el directorio publicado como `.` tal como indica `netlify.toml`.
+1. En el repositorio, abre **Settings > Pages**.
+2. En **Build and deployment**, selecciona **Deploy from a branch**.
+3. Elige la rama `main` y la carpeta `/ (root)`.
+4. Guarda los cambios. GitHub generará la URL pública del sitio.
