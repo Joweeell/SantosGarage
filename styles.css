@@ -157,6 +157,14 @@ h1 em { color: var(--red); font-style: normal; }
   color: var(--black); font-family: "Barlow Condensed", sans-serif;
   font-size: 20px;
 }
+.plan-includes {
+  min-height: 58px;
+  margin: 0 0 12px;
+  color: #777a80;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.featured .plan-includes { color: #adafb3; }
 .featured .plan-prices strong { color: var(--black); }
 
 .service-card.featured:hover,
