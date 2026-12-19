@@ -344,6 +344,11 @@ footer { background: #1a1b20; color: #a0a0a3; }
   border-radius: 50%; background: #25d366; color: var(--white);
   box-shadow: 0 10px 30px rgba(0,0,0,.25); font-size: 22px;
 }
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
 
 @media (max-width: 900px) {
   .container { width: min(100% - 32px, 1120px); }
