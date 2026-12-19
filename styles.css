@@ -295,11 +295,12 @@ h1 em { color: var(--red); font-style: normal; }
 .agenda { background: var(--black); color: var(--white); }
 .agenda-grid { min-height: 330px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
 .agenda h2 { max-width: 480px; }
-.agenda-details { display: flex; align-items: center; justify-content: flex-end; gap: 20px; }
-.agenda-details > div { display: flex; flex-direction: column; min-width: 180px; }
-.agenda-details small { color: #919398; margin-bottom: 10px; }
-.agenda-details strong { font-size: 16px; }
-.agenda-details b { margin-top: 5px; color: var(--red); font-family: "Barlow Condensed", sans-serif; font-size: 24px; }
+.agenda-details { width: 100%; display: grid; grid-template-columns: 132px 132px 150px 155px; align-items: center; justify-content: end; gap: 12px; }
+.agenda-details > div { display: flex; flex-direction: column; min-width: 0; }
+.agenda-details small { color: #919398; margin-bottom: 10px; white-space: nowrap; }
+.agenda-details strong { font-size: 15px; white-space: nowrap; }
+.agenda-details b { margin-top: 5px; color: var(--red); font-family: "Barlow Condensed", sans-serif; font-size: 20px; white-space: nowrap; }
+.agenda-details .button { width: 155px; min-height: 54px; gap: 8px; padding: 0 12px; white-space: nowrap; }
 .agenda-details .promotion-copy strong { color: var(--white); }
 
 footer { background: #1a1b20; color: #a0a0a3; }
