@@ -1,0 +1,22 @@
+# Santos Garage
+
+Landing page profesional para el taller de mantención y reparación de motos.
+
+## Vista previa
+
+Abre `index.html` en el navegador.
+
+## Datos incluidos
+
+- Servicios: mantención general, reparación mecánica e inspección precompra.
+- Horario: lunes a domingo, de 08:00 a 21:00.
+- Contacto: WhatsApp +56 9 5971 1044.
+
+La dirección no se incluye hasta que esté disponible.
+
+## Publicación en Netlify
+
+1. Crea una cuenta en Netlify.
+2. Selecciona **Add new project** y luego **Deploy manually**.
+3. Arrastra esta carpeta completa a Netlify.
+4. Mantén el directorio publicado como `.` tal como indica `netlify.toml`.
