@@ -8,7 +8,10 @@ Abre `index.html` en el navegador.
 
 ## Datos incluidos
 
-- Servicios: mantención general, reparación mecánica e inspección precompra.
+- Taller ubicado en Ñuñoa.
+- Planes Santísimo, Bendito y Devoto.
+- Servicios adicionales con precios.
+- Promoción de inauguración: 40% de descuento hasta el 31/01/2027.
 - Horario: lunes a domingo, de 08:00 a 21:00.
 - Contacto: WhatsApp +56 9 5971 1044.
 
