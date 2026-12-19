@@ -23,3 +23,15 @@ La dirección no se incluye hasta que esté disponible.
 2. En **Build and deployment**, selecciona **Deploy from a branch**.
 3. Elige la rama `main` y la carpeta `/ (root)`.
 4. Guarda los cambios. GitHub generará la URL pública del sitio.
+
+## Aparición en buscadores
+
+El sitio incluye título, descripción, datos estructurados, `robots.txt` y `sitemap.xml`.
+
+Para acelerar la indexación:
+
+1. Registra la propiedad en Google Search Console.
+2. Envía `https://joweeell.github.io/SantosGarage/sitemap.xml`.
+3. Solicita indexación para `https://joweeell.github.io/SantosGarage/`.
+
+Google puede tardar varios días o semanas; no hay garantía de primera posición.
