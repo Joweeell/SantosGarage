@@ -104,7 +104,7 @@ h1 em { color: var(--red); font-style: normal; }
 .section-heading h2, .about h2, .agenda h2 { margin: 0; font-size: clamp(46px, 6vw, 70px); line-height: .95; text-transform: uppercase; }
 .section-heading > p { max-width: 390px; margin: 0 0 5px; color: var(--muted); line-height: 1.7; }
 .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid #d7d3ca; }
-.service-card { min-height: 430px; position: relative; padding: 34px; background: #f6f3ec; border-right: 1px solid #d7d3ca; }
+.service-card { min-height: 480px; position: relative; padding: 34px; background: #f6f3ec; border-right: 1px solid #d7d3ca; }
 .service-card:last-child { border-right: 0; }
 .service-card {
   transition: transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease;
@@ -130,7 +130,7 @@ h1 em { color: var(--red); font-style: normal; }
 .service-card:focus-within .plan-prices strong {
   color: var(--white);
 }
-.service-card.featured { background: var(--black); color: var(--white); transform: translateY(-12px); box-shadow: 0 18px 40px rgba(0,0,0,.12); }
+.service-card.featured { background: #f6f3ec; color: var(--black); transform: translateY(-12px); box-shadow: 0 18px 40px rgba(0,0,0,.12); }
 .service-number { color: #a7a49e; font-family: "Barlow Condensed", sans-serif; font-size: 14px; }
 .service-icon { width: 52px; height: 52px; display: grid; place-items: center; margin: 32px 0 26px; border: 1px solid #c9c5bc; color: var(--red); transform: rotate(45deg); }
 .service-icon::first-letter { transform: rotate(-45deg); }
@@ -138,8 +138,9 @@ h1 em { color: var(--red); font-style: normal; }
 .service-card h3 { margin: 0 0 14px; font-size: 29px; text-transform: uppercase; }
 .service-card p { min-height: 82px; margin: 0; color: #777a80; line-height: 1.75; font-size: 14px; }
 .featured p { color: #777a80; }
-.service-card > a { position: absolute; bottom: 24px; left: 34px; min-height: 44px; display: flex; align-items: center; gap: 12px; padding: 0 14px; border: 1px solid #d7d3ca; background: var(--cream); font-size: 13px; font-weight: 800; }
-.featured > a { border-color: var(--line); background: transparent; color: var(--white); }
+.featured .plan-icon { border: 2px solid #d2a64f; }
+.service-card > a { position: absolute; bottom: 18px; left: 34px; min-height: 44px; display: flex; align-items: center; gap: 12px; padding: 0 14px; border: 1px solid #d7d3ca; background: #fff; font-size: 13px; font-weight: 800; }
+.featured > a { border-color: #d2a64f; background: #fff; color: var(--black); }
 .service-card > a span { color: var(--red); }
 .recommended-badge {
   position: absolute;
@@ -162,7 +163,7 @@ h1 em { color: var(--red); font-style: normal; }
   font-size: 26px; font-weight: 800;
 }
 .featured .plan-icon { border-color: #c9c5bc; }
-.plan-prices { margin-top: 18px; }
+.plan-prices { margin: 18px 0 58px; }
 .plan-prices p {
   min-height: 38px; display: flex; align-items: center; justify-content: space-between;
   margin: 0; border-bottom: 1px solid #d7d3ca; color: #777a80; font-size: 12px;
