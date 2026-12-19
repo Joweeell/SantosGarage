@@ -238,8 +238,29 @@ h1 em { color: var(--red); font-style: normal; }
 .about-grid { min-height: 620px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
 .about-visual {
   height: 620px; position: relative;
-  background: linear-gradient(135deg, #303136, #202126);
+  background: #202126;
   clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-visual iframe {
+  width: calc(100% - 48px);
+  height: 570px;
+  border: 0;
+  border-radius: 4px;
+  background: #202126;
+}
+.reel-link {
+  position: absolute;
+  right: 28px;
+  bottom: 18px;
+  z-index: 4;
+  padding: 9px 12px;
+  background: #202126;
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 800;
 }
 .about-visual::before {
   content: ""; position: absolute; inset: 0;
@@ -304,6 +325,7 @@ footer { background: #1a1b20; color: #a0a0a3; }
   .service-card.featured { transform: none; }
   .about-grid { grid-template-columns: 1fr; }
   .about-visual { height: 500px; clip-path: none; }
+  .about-visual iframe { height: 470px; }
   .about-copy { padding: 70px 20px; }
   .agenda-grid { grid-template-columns: 1fr; gap: 30px; padding-top: 60px; padding-bottom: 60px; }
   .agenda-details { justify-content: flex-start; }
@@ -327,6 +349,7 @@ footer { background: #1a1b20; color: #a0a0a3; }
   .price-list p { grid-template-columns: 1fr 120px; gap: 12px; padding: 10px 0; }
   .service-card { min-height: 360px; }
   .about-visual { height: 390px; }
+  .about-visual iframe { width: calc(100% - 24px); height: 350px; }
   .wheel { bottom: 70px; width: 130px; height: 130px; border-width: 16px; }
   .wheel-left { left: 34px; }
   .wheel-right { right: 34px; }
