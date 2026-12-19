@@ -266,7 +266,7 @@ h1 em { color: var(--red); font-style: normal; }
 .agenda { background: var(--black); color: var(--white); }
 .agenda-grid { min-height: 330px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
 .agenda h2 { max-width: 480px; }
-.agenda-details { display: flex; align-items: center; justify-content: flex-end; gap: 32px; }
+.agenda-details { display: flex; align-items: center; justify-content: flex-end; gap: 20px; }
 .agenda-details > div { display: flex; flex-direction: column; min-width: 180px; }
 .agenda-details small { color: #919398; margin-bottom: 10px; }
 .agenda-details strong { font-size: 16px; }
